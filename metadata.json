@@ -1,0 +1,6 @@
+{
+  "name": "SkillPlus Nepal",
+  "description": "A comprehensive, high-fidelity directory and comparison platform for vocational training and skill-building institutes in Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

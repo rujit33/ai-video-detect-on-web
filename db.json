@@ -1,0 +1,435 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin SkillPlus",
+      "email": "admin@skillplus.gov.np",
+      "role": "admin",
+      "password_hash": "admin123"
+    },
+    {
+      "id": 2,
+      "name": "Broadway Instructor",
+      "email": "broadway@instructor.com",
+      "role": "vendor",
+      "password_hash": "broadway123"
+    },
+    {
+      "id": 3,
+      "name": "Aayush Shrestha",
+      "email": "aayush@gmail.com",
+      "role": "user",
+      "password_hash": "user123"
+    },
+    {
+      "id": 4,
+      "name": "Gateway Chef",
+      "email": "chef@gateway.com",
+      "role": "vendor",
+      "password_hash": "gateway123"
+    },
+    {
+      "id": 5,
+      "name": "Pokhara Admin",
+      "email": "pokhara@tech.com",
+      "role": "vendor",
+      "password_hash": "pokhara123"
+    },
+    {
+      "id": 6,
+      "name": "Neosphere Principal",
+      "email": "principal@neosphere.com",
+      "role": "vendor",
+      "password_hash": "neosphere123"
+    },
+    {
+      "id": 7,
+      "name": "Sita Thapa",
+      "email": "sita@gmail.com",
+      "role": "user",
+      "password_hash": "sita123"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Information Technology",
+      "icon": "Laptop",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "name": "Hospitality & Culinary",
+      "icon": "Coffee",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "name": "Engineering & Trades",
+      "icon": "Wrench",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "name": "Language & Test Prep",
+      "icon": "Languages",
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "name": "Beauty & Fashion",
+      "icon": "Sparkles",
+      "is_active": true
+    }
+  ],
+  "subcategories": [
+    {
+      "id": 11,
+      "category_id": 1,
+      "name": "Web Development",
+      "is_active": true
+    },
+    {
+      "id": 12,
+      "category_id": 1,
+      "name": "Mobile App Development",
+      "is_active": true
+    },
+    {
+      "id": 13,
+      "category_id": 1,
+      "name": "Python & Machine Learning",
+      "is_active": true
+    },
+    {
+      "id": 14,
+      "category_id": 1,
+      "name": "UI/UX Design",
+      "is_active": true
+    },
+    {
+      "id": 15,
+      "category_id": 1,
+      "name": "Cybersecurity & Networking",
+      "is_active": true
+    },
+    {
+      "id": 21,
+      "category_id": 2,
+      "name": "Professional Barista & Coffee Art",
+      "is_active": true
+    },
+    {
+      "id": 22,
+      "category_id": 2,
+      "name": "Culinary Cook Training",
+      "is_active": true
+    },
+    {
+      "id": 23,
+      "category_id": 2,
+      "name": "Baking & Pastry Arts",
+      "is_active": true
+    },
+    {
+      "id": 31,
+      "category_id": 3,
+      "name": "House Wiring & Electrician",
+      "is_active": true
+    },
+    {
+      "id": 32,
+      "category_id": 3,
+      "name": "Plumbing and Sanitary Technology",
+      "is_active": true
+    },
+    {
+      "id": 41,
+      "category_id": 4,
+      "name": "IELTS Academic Prep",
+      "is_active": true
+    },
+    {
+      "id": 42,
+      "category_id": 4,
+      "name": "Japanese Language N5-N4",
+      "is_active": true
+    },
+    {
+      "id": 43,
+      "category_id": 4,
+      "name": "Korean Language EPS-TOPIK",
+      "is_active": true
+    },
+    {
+      "id": 51,
+      "category_id": 5,
+      "name": "Professional Makeup & Hair Styling",
+      "is_active": true
+    },
+    {
+      "id": 52,
+      "category_id": 5,
+      "name": "Fashion & Apparel Designing",
+      "is_active": true
+    }
+  ],
+  "vendors": [
+    {
+      "id": 101,
+      "user_id": 2,
+      "institute_name": "Broadway Infosys Nepal",
+      "description": "Broadway Infosys is an ISO 9001:2015 certified IT training institute offering premium computing and programming courses in Nepal since 2008. We have trained over 25,000 students and help them bridge the gap between academic theory and technical skills.",
+      "email": "info@broadwayinfosys.com",
+      "phone": "+977-1-4111234",
+      "website": "https://broadwayinfosys.com",
+      "address": "Tinkune, Kathmandu, Nepal",
+      "latitude": 27.6845,
+      "longitude": 85.3456,
+      "map_url": "https://maps.google.com/?q=Broadway+Infosys+Kathmandu",
+      "logo": "BI",
+      "status": "approved",
+      "verified_at": "2026-01-15T10:00:00Z"
+    },
+    {
+      "id": 102,
+      "user_id": 4,
+      "institute_name": "Gateway Culinary Academy",
+      "description": "Gateway Culinary Academy is Lalitpur’s premier vocational school focusing on professional culinary arts, barista coaching, and commercial pastry skills. Designed by certified international chefs to provide the best hands-on practical curriculum.",
+      "email": "info@gatewayculinary.edu.np",
+      "phone": "+977-1-5544321",
+      "website": "https://gatewayculinary.edu.np",
+      "address": "Jhamsikhel, Lalitpur, Nepal",
+      "latitude": 27.6792,
+      "longitude": 85.3113,
+      "map_url": "https://maps.google.com/?q=Gateway+Culinary+Lalitpur",
+      "logo": "GCA",
+      "status": "approved",
+      "verified_at": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": 103,
+      "user_id": 5,
+      "institute_name": "Pokhara Technical & Vocational School",
+      "description": "Providing crucial hands-on skills in electrical wiring, high-pressure welding, and plumbing diagnostics. We prepare local youth for domestic job opportunities and global CTEVT certified employment.",
+      "email": "contact@pokharatech.edu.np",
+      "phone": "+977-61-532109",
+      "website": "https://pokharatech.edu.np",
+      "address": "Mahendrapool, Pokhara, Nepal",
+      "latitude": 28.2215,
+      "longitude": 83.9912,
+      "map_url": "https://maps.google.com/?q=Pokhara+Technical",
+      "logo": "PT",
+      "status": "approved",
+      "verified_at": "2026-03-10T09:30:00Z"
+    },
+    {
+      "id": 104,
+      "user_id": 6,
+      "institute_name": "Neosphere IT Academy",
+      "description": "Neosphere represents next-generation vocational coaching. Offering world-class classroom learning environments for UI/UX Design, Python frameworks, and professional TOEFL/IELTS preparation.",
+      "email": "support@neosphere.com.np",
+      "phone": "+977-1-4498765",
+      "website": "https://neosphere.com.np",
+      "address": "New Baneshwor, Kathmandu, Nepal",
+      "latitude": 27.6912,
+      "longitude": 85.3341,
+      "map_url": "https://maps.google.com/?q=Neosphere+Baneshwor",
+      "logo": "NS",
+      "status": "approved",
+      "verified_at": "2026-04-05T14:15:00Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1001,
+      "subcategory_id": 11,
+      "vendor_profile_id": 101,
+      "level": "intermediate",
+      "icon": "code",
+      "title": "MERN Full Stack Developer",
+      "slug": "mern-full-stack-developer",
+      "duration": "3 Months (120 Hours)",
+      "description": "Master React, Node.js, Express, and MongoDB. Build robust production-ready web projects under senior Nepalese software architects. Includes portfolio audits and certified internship placements.",
+      "thumbnail": "web",
+      "price": 18500,
+      "is_active": true,
+      "is_featured": true
+    },
+    {
+      "id": 1002,
+      "subcategory_id": 21,
+      "vendor_profile_id": 102,
+      "level": "beginner",
+      "icon": "coffee",
+      "title": "Professional Barista and Coffee Art",
+      "slug": "professional-barista-and-coffee-art",
+      "duration": "4 Weeks (40 Hours)",
+      "description": "An intensive, hands-on masterclass focusing on espresso diagnostics, grinder calibration, milk foaming physics, and standard latte designs (heart, rosetta, tulip). Perfect for students planning to study abroad in Australia or the UK.",
+      "thumbnail": "coffee",
+      "price": 12000,
+      "is_active": true,
+      "is_featured": true
+    },
+    {
+      "id": 1003,
+      "subcategory_id": 41,
+      "vendor_profile_id": 104,
+      "level": "advanced",
+      "icon": "book",
+      "title": "IELTS Exam Preparation Masterclass",
+      "slug": "ielts-exam-preparation-masterclass",
+      "duration": "6 Weeks",
+      "description": "Get tailored training on the IELTS Academic module. Features intensive timed mock drills across Speaking, Listening, Writing task 1 & 2, and analytical Reading. Daily feedback and personal consultations included.",
+      "thumbnail": "book",
+      "price": 6500,
+      "is_active": true,
+      "is_featured": true
+    },
+    {
+      "id": 1004,
+      "subcategory_id": 31,
+      "vendor_profile_id": 103,
+      "level": "beginner",
+      "icon": "wrench",
+      "title": "Industrial & Domestic Electrician",
+      "slug": "industrial-domestic-electrician",
+      "duration": "2 Months",
+      "description": "Practical electrical instruction focusing on internal building layouts, switchboard fabrication, relay diagnosis, grounding logic, and safety compliance. Follows CTEVT vocational standards.",
+      "thumbnail": "electrician",
+      "price": 15000,
+      "is_active": true,
+      "is_featured": false
+    },
+    {
+      "id": 1005,
+      "subcategory_id": 14,
+      "vendor_profile_id": 101,
+      "level": "beginner",
+      "icon": "palette",
+      "title": "UI/UX Design with Figma",
+      "slug": "ui-ux-design-with-figma",
+      "duration": "2 Months",
+      "description": "Acquire practical competency in user research methodologies, wireframing, interactive mockup transitions, and constructing responsive UI component libraries in Figma.",
+      "thumbnail": "uiux",
+      "price": 14000,
+      "is_active": true,
+      "is_featured": false
+    },
+    {
+      "id": 1006,
+      "subcategory_id": 23,
+      "vendor_profile_id": 102,
+      "level": "intermediate",
+      "icon": "cookie",
+      "title": "Advanced French Baking & Pastry Arts",
+      "slug": "advanced-french-baking-pastry-arts",
+      "duration": "8 Weeks (80 Hours)",
+      "description": "Master the art of classic French pastries. Learn laminated doughs, tarts, eclairs, macarons, and artisanal sourdough baking. Designed for aspiring pastry chefs.",
+      "thumbnail": "pastry",
+      "price": 24500,
+      "is_active": true,
+      "is_featured": false
+    }
+  ],
+  "batches": [
+    {
+      "id": 2001,
+      "course_id": 1001,
+      "start_date": "2026-07-15",
+      "end_date": "2026-10-15",
+      "available_seats": 8,
+      "batch_time": "07:00 AM - 09:00 AM (Morning)"
+    },
+    {
+      "id": 2002,
+      "course_id": 1001,
+      "start_date": "2026-08-01",
+      "end_date": "2026-11-01",
+      "available_seats": 12,
+      "batch_time": "04:00 PM - 06:00 PM (Evening)"
+    },
+    {
+      "id": 2003,
+      "course_id": 1002,
+      "start_date": "2026-07-10",
+      "end_date": "2026-08-07",
+      "available_seats": 3,
+      "batch_time": "10:00 AM - 12:00 PM (Morning)"
+    },
+    {
+      "id": 2004,
+      "course_id": 1003,
+      "start_date": "2026-07-08",
+      "end_date": "2026-08-19",
+      "available_seats": 15,
+      "batch_time": "02:00 PM - 03:30 PM (Afternoon)"
+    },
+    {
+      "id": 2005,
+      "course_id": 1004,
+      "start_date": "2026-07-20",
+      "end_date": "2026-09-20",
+      "available_seats": 6,
+      "batch_time": "01:00 PM - 04:00 PM (Afternoon)"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 3001,
+      "course_id": 1001,
+      "user_id": 3,
+      "rating": 5,
+      "comment": "The MERN stack course at Broadway Infosys completely transformed my career. The instructor was exceptionally knowledgeable, and the hands-on projects helped me secure a front-end developer job in Kathmandu within weeks of graduating.",
+      "is_featured": true,
+      "created_at": "2026-05-12T10:00:00Z"
+    },
+    {
+      "id": 3002,
+      "course_id": 1002,
+      "user_id": 3,
+      "rating": 5,
+      "comment": "Incredible hands-on practice. Gateway Culinary has top-of-the-line espresso machines and the instructor who has worked in Dubai was excellent. Highly recommended for anyone wanting to work abroad as a barista.",
+      "is_featured": true,
+      "created_at": "2026-06-01T14:30:00Z"
+    },
+    {
+      "id": 3003,
+      "course_id": 1003,
+      "user_id": 7,
+      "rating": 4,
+      "comment": "Excellent preparation. I was struggling with writing, but the detailed individual feedback here helped me bump my band score from 6.0 to 7.5. Great environment!",
+      "is_featured": false,
+      "created_at": "2026-06-15T11:20:00Z"
+    }
+  ],
+  "tokens": {
+    "token-admin-1": {
+      "user": {
+        "id": 1,
+        "name": "Admin SkillPlus",
+        "email": "admin@skillplus.gov.np",
+        "role": "admin",
+        "password_hash": "admin123"
+      }
+    },
+    "token-vendor-1": {
+      "user": {
+        "id": 2,
+        "name": "Broadway Instructor",
+        "email": "broadway@instructor.com",
+        "role": "vendor",
+        "password_hash": "broadway123"
+      }
+    },
+    "token-user-1": {
+      "user": {
+        "id": 3,
+        "name": "Aayush Shrestha",
+        "email": "aayush@gmail.com",
+        "role": "user",
+        "password_hash": "user123"
+      }
+    }
+  }
+}
